@@ -1,0 +1,1719 @@
+[
+ {
+ "placeholder": "Add1",
+ "source": "REQUEST_DATA",
+ "mapping": null,
+ "request_key": "recipient_address_line_1",
+ "label": "Recipient Address Line 1",
+ "required": true,
+ "input_type": "text",
+ "options": [],
+ "description": "Appears in the recipient address block before the salutation; this is the letter recipient, not the employee profile address.",
+ "source_field": "request.request_data.recipient_address_line_1",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 5,
+ "in_table": false,
+ "text": "«Add1»,"
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 5,
+ "in_table": false,
+ "text": "«Add1»,"
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 5,
+ "in_table": false,
+ "text": "«Add1»,"
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«Add1»,"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«Add1»,"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«Add1»,"
+ }
+ ]
+ },
+ {
+ "placeholder": "Add2",
+ "source": "REQUEST_DATA",
+ "mapping": null,
+ "request_key": "recipient_address_line_2",
+ "label": "Recipient Address Line 2",
+ "required": true,
+ "input_type": "text",
+ "options": [],
+ "description": "Appears in the recipient address block before the salutation; this is the letter recipient, not the employee profile address.",
+ "source_field": "request.request_data.recipient_address_line_2",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«Add2» "
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«Add2» "
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«Add2» "
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«Add2»,"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«Add2»,"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«Add2»,"
+ }
+ ]
+ },
+ {
+ "placeholder": "Add3",
+ "source": "REQUEST_DATA",
+ "mapping": null,
+ "request_key": "recipient_address_line_3",
+ "label": "Recipient Address Line 3",
+ "required": true,
+ "input_type": "text",
+ "options": [],
+ "description": "Appears in the recipient address block before the salutation; this is the letter recipient, not the employee profile address.",
+ "source_field": "request.request_data.recipient_address_line_3",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«Add3»"
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«Add3»"
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«Add3»"
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 8,
+ "in_table": false,
+ "text": "«Add3»."
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 8,
+ "in_table": false,
+ "text": "«Add3»."
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 8,
+ "in_table": false,
+ "text": "«Add3»."
+ }
+ ]
+ },
+ {
+ "placeholder": "Appoinment_Date",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.appointment_date",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.appointment_date",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "The above named is a permanent employee of this Authority since «Appoinment_Date» and presently holds the position of «Position»."
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "The above named is a permanent employee of this Authority since «Appoinment_Date» and presently holds the position of «Position»."
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "The above named is a permanent employee of this Authority since «Appoinment_Date» and presently holds the position of «Position». (Under 03 years’ probation period)"
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "The above named is a permanent officer of this Authority since «Appoinment_Date» and presently holds the position of «Position»."
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "The above named is a permanent officer of this Authority since «Appoinment_Date» and presently holds the position of «Position»."
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "The above named is a permanent officer of this Authority since «Appoinment_Date» and presently holds the position of «Position». (Under 03 years’ probation period)"
+ }
+ ]
+ },
+ {
+ "placeholder": "CoNo",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ }
+ ]
+ },
+ {
+ "placeholder": "Computer_No",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ }
+ ]
+ },
+ {
+ "placeholder": "Date",
+ "source": "SYSTEM_DATA",
+ "mapping": "issue_date",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Issue date generated by the existing merge service.",
+ "source_field": "issue_date",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ }
+ ]
+ },
+ {
+ "placeholder": "Dear_SirMadam",
+ "source": "ADMIN_DATA",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Appears as the recipient salutation. No approved salutation policy or value source is configured.",
+ "source_field": "config.letter_templates.admin_values.Dear_SirMadam",
+ "templates": [
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 12,
+ "in_table": false,
+ "text": "«Dear_SirMadam»,"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 12,
+ "in_table": false,
+ "text": "«Dear_SirMadam»,"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 12,
+ "in_table": false,
+ "text": "«Dear_SirMadam»,"
+ }
+ ]
+ },
+ {
+ "placeholder": "EPF_NO",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "Sinhala age 55.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«තනතුර» - «සේවා_අංකය» «EPF_NO»"
+ }
+ ]
+ },
+ {
+ "placeholder": "Executive_Grade",
+ "source": "EMPLOYEE_DATA",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Appears beside the employee designation. No confirmed executive-grade field exists; salary_scale is not assumed equivalent.",
+ "source_field": null,
+ "templates": [
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "«Position» - «Executive_Grade»"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "«Position» - «Executive_Grade»"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "«Position» - «Executive_Grade»"
+ }
+ ]
+ },
+ {
+ "placeholder": "F15",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 9,
+ "in_table": false,
+ "text": "«F15»."
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 9,
+ "in_table": false,
+ "text": "«F15»."
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 9,
+ "in_table": false,
+ "text": "«F15»."
+ }
+ ]
+ },
+ {
+ "placeholder": "HRDEX",
+ "source": "ADMIN_DATA",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Appears as a prefix in the official reference block. The administrative reference convention and value are not configured.",
+ "source_field": "config.letter_templates.admin_values.HRDEX",
+ "templates": [
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «HRDEX»/«Computer_No»«Date»"
+ }
+ ]
+ },
+ {
+ "placeholder": "HRDNEXTNT",
+ "source": "ADMIN_DATA",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Appears as a prefix in the official reference block. The administrative reference convention and value are not configured.",
+ "source_field": "config.letter_templates.admin_values.HRDNEXTNT",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": "«HRDNEXTNT»/«CoNo» «Date»"
+ }
+ ]
+ },
+ {
+ "placeholder": "Head",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 4,
+ "in_table": false,
+ "text": "«Head»,"
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 4,
+ "in_table": false,
+ "text": "«Head»,"
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 4,
+ "in_table": false,
+ "text": "«Head»,"
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 5,
+ "in_table": false,
+ "text": "«Head»,"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 5,
+ "in_table": false,
+ "text": "«Head»,"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 5,
+ "in_table": false,
+ "text": "«Head»,"
+ }
+ ]
+ },
+ {
+ "placeholder": "Name",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.full_name",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.full_name",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 13,
+ "in_table": false,
+ "text": "«Name» "
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 13,
+ "in_table": false,
+ "text": "«Name» "
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 13,
+ "in_table": false,
+ "text": "«Name» "
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 15,
+ "in_table": false,
+ "text": "«Name»"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 15,
+ "in_table": false,
+ "text": "«Name»"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 15,
+ "in_table": false,
+ "text": "«Name»"
+ }
+ ]
+ },
+ {
+ "placeholder": "Position",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.designation",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.designation",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«Position» - «Service_No» "
+ },
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "The above named is a permanent employee of this Authority since «Appoinment_Date» and presently holds the position of «Position»."
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«Position» - «Service_No» "
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "The above named is a permanent employee of this Authority since «Appoinment_Date» and presently holds the position of «Position»."
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«Position» - «Service_No» "
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "The above named is a permanent employee of this Authority since «Appoinment_Date» and presently holds the position of «Position». (Under 03 years’ probation period)"
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "«Position» - «Executive_Grade»"
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "The above named is a permanent officer of this Authority since «Appoinment_Date» and presently holds the position of «Position»."
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "«Position» - «Executive_Grade»"
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "The above named is a permanent officer of this Authority since «Appoinment_Date» and presently holds the position of «Position»."
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "«Position» - «Executive_Grade»"
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "The above named is a permanent officer of this Authority since «Appoinment_Date» and presently holds the position of «Position». (Under 03 years’ probation period)"
+ }
+ ]
+ },
+ {
+ "placeholder": "Retirement_Date",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.retirement_date",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.retirement_date",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age. "
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 60 years. "
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age. "
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age."
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 60 years. "
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age."
+ }
+ ]
+ },
+ {
+ "placeholder": "Service_No",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.service_no",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.service_no",
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«Position» - «Service_No» "
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«Position» - «Service_No» "
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«Position» - «Service_No» "
+ }
+ ]
+ },
+ {
+ "placeholder": "SheHe",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age. "
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 60 years. "
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age. "
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age."
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 60 years. "
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age."
+ }
+ ]
+ },
+ {
+ "placeholder": "herhis",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "English age 55.docx",
+ "English age 60.docx",
+ "English probation.docx",
+ "Executive age 55.docx",
+ "Executive age 60.docx",
+ "Executive probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age. "
+ },
+ {
+ "template": "English age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "This certificate is being issued at «herhis» request."
+ },
+ {
+ "template": "English age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "This certificate is being issued at «herhis» request."
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age. "
+ },
+ {
+ "template": "English probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "This certificate is being issued at «herhis» request."
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age."
+ },
+ {
+ "template": "Executive age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 22,
+ "in_table": false,
+ "text": "This certificate is being issued at «herhis» request please."
+ },
+ {
+ "template": "Executive age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 22,
+ "in_table": false,
+ "text": "This certificate is being issued at «herhis» request please."
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«SheHe» is due to retire from the service on «Retirement_Date» reaching the age of 55 years. However upon satisfactory efficiency and performance of «herhis» service during the preceding year, service may be extended up to 60 years of age."
+ },
+ {
+ "template": "Executive probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 22,
+ "in_table": false,
+ "text": "This certificate is being issued at «herhis» request please."
+ }
+ ]
+ },
+ {
+ "placeholder": "ආයතන_ප්රධානි",
+ "source": "REQUEST_DATA",
+ "mapping": null,
+ "request_key": "recipient_organization_head",
+ "label": "Recipient Organization Head",
+ "required": true,
+ "input_type": "text",
+ "options": [],
+ "description": "Appears in the recipient address block before the salutation; this is the letter recipient, not the employee profile address.",
+ "source_field": "request.request_data.recipient_organization_head",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«ආයතන_ප්රධානි»,"
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 4,
+ "in_table": false,
+ "text": "«ආයතන_ප්රධානි»,"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 5,
+ "in_table": false,
+ "text": "«ආයතන_ප්රධානි»,"
+ }
+ ]
+ },
+ {
+ "placeholder": "තනතුර",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.designation",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.designation",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«තනතුර» - «සේවා_අංකය»"
+ },
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 23,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «ලිපි_04» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ වසර 03ක පරිවාස කාලයකට යටත්ව ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«තනතුර» - «සේවා_අංකය» «EPF_NO»"
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «මහතා_මහත්මිය» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "«තනතුර» - «සේවා_අංකය»"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 19,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «මහතා_මහත්මිය» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ }
+ ]
+ },
+ {
+ "placeholder": "දිනය",
+ "source": "SYSTEM_DATA",
+ "mapping": "issue_date",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Issue date generated by the existing merge service.",
+ "source_field": "issue_date",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය» "
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය»"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය» "
+ }
+ ]
+ },
+ {
+ "placeholder": "නම",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.full_name",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.full_name",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 19,
+ "in_table": false,
+ "text": "«නම» "
+ },
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 27,
+ "in_table": false,
+ "text": "මෙම ලිපිය «නම»ගේ ඉල්ලීම පරිදි නිකුත් කරන ලදී."
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 13,
+ "in_table": false,
+ "text": "«නම» "
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "මෙම ලිපිය «නම»ගේ ඉල්ලීම පරිදි නිකුත් කරන ලදී. "
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 15,
+ "in_table": false,
+ "text": "«නම»"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 23,
+ "in_table": false,
+ "text": "මෙම ලිපිය «නම»ගේ ඉල්ලීම පරිදි නිකුත් කරන ලදී."
+ }
+ ]
+ },
+ {
+ "placeholder": "පත්වීම්_දිනය",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.appointment_date",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.appointment_date",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 23,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «ලිපි_04» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ වසර 03ක පරිවාස කාලයකට යටත්ව ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «මහතා_මහත්මිය» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 19,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «මහතා_මහත්මිය» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ }
+ ]
+ },
+ {
+ "placeholder": "පරි_අං",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය» "
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය»"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය» "
+ }
+ ]
+ },
+ {
+ "placeholder": "මහතා_මහත්මිය",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «මහතා_මහත්මිය» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "මෙම සේවක «මහතා_මහත්මිය» වයස අවුරුදු 55සම්පුර්ණ වීම මත «විශ්රාම_දිනය» දින සිට සේවයෙන් විශ්‍රාම ගැන්වීමට නියමිතව ඇත. එහෙත්, පූර්වාසන්න වසර තුළ කාර්ය සාධනය සහ කාර්යක්ෂමතාවය සතුටුදායක වීම මත වයස අවුරුදු 60 දක්වා සේවයේ යෙදී සිටිය හැකිය."
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 19,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «මහතා_මහත්මිය» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 21,
+ "in_table": false,
+ "text": "මෙම සේවක «මහතා_මහත්මිය» වයස අවුරුදු 60 සම්පුර්ණ වීම මත «විශ්රාම_දිනය» දින සිට සේවයෙන් විශ්‍රාම ගැන්වීමට නියමිතය. "
+ }
+ ]
+ },
+ {
+ "placeholder": "මාසකොවිධානො",
+ "source": "ADMIN_DATA",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Appears as a prefix in the official reference block. The administrative reference convention and value are not configured.",
+ "source_field": "config.letter_templates.admin_values.මාසකොවිධානො",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය» "
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය»"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 1,
+ "in_table": false,
+ "text": " «මාසකොවිධානො»«පරි_අං» «දිනය» "
+ }
+ ]
+ },
+ {
+ "placeholder": "ලිපි_01",
+ "source": "REQUEST_DATA",
+ "mapping": null,
+ "request_key": "recipient_address_line_1",
+ "label": "Recipient Address Line 1",
+ "required": true,
+ "input_type": "text",
+ "options": [],
+ "description": "Appears in the recipient address block before the salutation; this is the letter recipient, not the employee profile address.",
+ "source_field": "request.request_data.recipient_address_line_1",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«ලිපි_01»,"
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 5,
+ "in_table": false,
+ "text": "«ලිපි_01»,"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«ලිපි_01»,"
+ }
+ ]
+ },
+ {
+ "placeholder": "ලිපි_02",
+ "source": "REQUEST_DATA",
+ "mapping": null,
+ "request_key": "recipient_address_line_2",
+ "label": "Recipient Address Line 2",
+ "required": true,
+ "input_type": "text",
+ "options": [],
+ "description": "Appears in the recipient address block before the salutation; this is the letter recipient, not the employee profile address.",
+ "source_field": "request.request_data.recipient_address_line_2",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 8,
+ "in_table": false,
+ "text": "«ලිපි_02»,"
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 6,
+ "in_table": false,
+ "text": "«ලිපි_02»,"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«ලිපි_02»"
+ }
+ ]
+ },
+ {
+ "placeholder": "ලිපි_03",
+ "source": "REQUEST_DATA",
+ "mapping": null,
+ "request_key": "recipient_address_line_3",
+ "label": "Recipient Address Line 3",
+ "required": true,
+ "input_type": "text",
+ "options": [],
+ "description": "Appears in the recipient address block before the salutation; this is the letter recipient, not the employee profile address.",
+ "source_field": "request.request_data.recipient_address_line_3",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 9,
+ "in_table": false,
+ "text": "«ලිපි_03»."
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 7,
+ "in_table": false,
+ "text": "«ලිපි_03»."
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 8,
+ "in_table": false,
+ "text": "«ලිපි_03»."
+ }
+ ]
+ },
+ {
+ "placeholder": "ලිපි_04",
+ "source": "UNRESOLVED",
+ "mapping": null,
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Meaning or authoritative value source requires business confirmation.",
+ "source_field": null,
+ "templates": [
+ "Sinhala Probation.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 23,
+ "in_table": false,
+ "text": "ඉහත නම හා සේවා අංකය හිමි සේවක «ලිපි_04» «පත්වීම්_දිනය» දින සිට ‍මෙම අධිකාරියේ වසර 03ක පරිවාස කාලයකට යටත්ව ස්ථීර සේවයේ යෙදී සිටින අතර, දැනට «තනතුර» තනතුරක් දරයි."
+ },
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 25,
+ "in_table": false,
+ "text": "මෙම සේවක «ලිපි_04» වයස අවුරුදු 55 සම්පුර්ණ වීම මත «විශ්රාම_දිනය» දින සිට සේවයෙන් විශ්‍රාම ගැන්වීමට නියමිතව ඇත. එහෙත්, පූර්වාසන්න වසර තුළ කාර්ය සාධනය සහ කාර්යක්ෂමතාවය සතුටුදායක වීම මත වයස අවුරුදු 60 දක්වා සේවයේ යෙදී සිටිය හැක."
+ }
+ ]
+ },
+ {
+ "placeholder": "විශ්රාම_දිනය",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.retirement_date",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.retirement_date",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 25,
+ "in_table": false,
+ "text": "මෙම සේවක «ලිපි_04» වයස අවුරුදු 55 සම්පුර්ණ වීම මත «විශ්රාම_දිනය» දින සිට සේවයෙන් විශ්‍රාම ගැන්වීමට නියමිතව ඇත. එහෙත්, පූර්වාසන්න වසර තුළ කාර්ය සාධනය සහ කාර්යක්ෂමතාවය සතුටුදායක වීම මත වයස අවුරුදු 60 දක්වා සේවයේ යෙදී සිටිය හැක."
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 18,
+ "in_table": false,
+ "text": "මෙම සේවක «මහතා_මහත්මිය» වයස අවුරුදු 55සම්පුර්ණ වීම මත «විශ්රාම_දිනය» දින සිට සේවයෙන් විශ්‍රාම ගැන්වීමට නියමිතව ඇත. එහෙත්, පූර්වාසන්න වසර තුළ කාර්ය සාධනය සහ කාර්යක්ෂමතාවය සතුටුදායක වීම මත වයස අවුරුදු 60 දක්වා සේවයේ යෙදී සිටිය හැකිය."
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 21,
+ "in_table": false,
+ "text": "මෙම සේවක «මහතා_මහත්මිය» වයස අවුරුදු 60 සම්පුර්ණ වීම මත «විශ්රාම_දිනය» දින සිට සේවයෙන් විශ්‍රාම ගැන්වීමට නියමිතය. "
+ }
+ ]
+ },
+ {
+ "placeholder": "සේවා_අංකය",
+ "source": "EMPLOYEE_DATA",
+ "mapping": "employee.service_no",
+ "request_key": null,
+ "label": null,
+ "required": true,
+ "input_type": null,
+ "options": [],
+ "description": "Uses the existing employee record; never supplied by the employee form.",
+ "source_field": "employee.service_no",
+ "templates": [
+ "Sinhala Probation.docx",
+ "Sinhala age 55.docx",
+ "Sinhala age 60.docx"
+ ],
+ "contexts": [
+ {
+ "template": "Sinhala Probation.docx",
+ "part": "word/document.xml",
+ "paragraph": 20,
+ "in_table": false,
+ "text": "«තනතුර» - «සේවා_අංකය»"
+ },
+ {
+ "template": "Sinhala age 55.docx",
+ "part": "word/document.xml",
+ "paragraph": 14,
+ "in_table": false,
+ "text": "«තනතුර» - «සේවා_අංකය» «EPF_NO»"
+ },
+ {
+ "template": "Sinhala age 60.docx",
+ "part": "word/document.xml",
+ "paragraph": 16,
+ "in_table": false,
+ "text": "«තනතුර» - «සේවා_අංකය»"
+ }
+ ]
+ }
+]
