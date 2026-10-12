@@ -1,0 +1,644 @@
+.admin-workspace {
+  --page-background: #f3f6fa;
+  --text-primary: #172f47;
+  --text-secondary: #536577;
+  --border: #d6e0e8;
+  --border-soft: #e2e8ef;
+  --card-radius: 14px;
+  --control-radius: 9px;
+  --card-shadow: 0 4px 18px #17324a0a;
+  --module-header-height: 76px;
+  --module-header-padding: 20px 22px;
+  font-size: 14px;
+}
+.admin-workspace .admin-sidebar {
+  background: linear-gradient(180deg, #102e47, #0c243a);
+  padding-top: 26px;
+}
+.admin-workspace .admin-brand {
+  padding-bottom: 28px;
+}
+.admin-workspace .admin-brand-logo {
+  width: 44px;
+}
+.admin-workspace .admin-brand strong {
+  font-size: 21px;
+}
+.admin-workspace .admin-nav-link {
+  min-height: 46px;
+  padding-block: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.admin-workspace .admin-nav-link.router-link-exact-active {
+  background: #1c84bd26;
+  border-color: #51bff02e;
+  box-shadow: inset 3px 0 #4fc3eb;
+}
+.admin-workspace .admin-topbar {
+  height: 72px;
+  padding: 12px 30px;
+  background: #ffffffed;
+  border-bottom-color: var(--border);
+  box-shadow: none;
+}
+.admin-workspace .admin-topbar h1 {
+  font-size: 20px;
+  margin-bottom: 3px;
+}
+.admin-workspace .admin-topbar p {
+  font-size: 12px;
+}
+.admin-workspace .admin-profile-chip {
+  min-height: 42px;
+  border-color: var(--border);
+  box-shadow: none;
+}
+.admin-workspace .admin-avatar {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 9px;
+  background: #e9f1fa;
+}
+.admin-workspace .admin-profile-copy strong {
+  font-size: 12px;
+}
+.admin-workspace .admin-account-name {
+  font-size: 11px;
+}
+.admin-workspace .admin-content {
+  padding: 28px 30px;
+}
+.admin-workspace .admin-content-inner {
+  max-width: 1400px;
+}
+.admin-workspace .admin-welcome {
+  margin: 0 0 18px;
+  gap: 20px;
+}
+.admin-workspace .admin-welcome h2,
+.admin-workspace .admin-section-intro h2 {
+  font-size: clamp(24px, 2.2vw, 30px);
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+.admin-workspace .admin-welcome p:not(.admin-eyebrow),
+.admin-workspace .admin-section-intro p:not(.admin-eyebrow) {
+  font-size: 13px;
+  line-height: 1.65;
+  margin-top: 8px;
+}
+.admin-workspace .admin-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: #527493;
+}
+.admin-workspace .admin-welcome .admin-eyebrow::after {
+  display: none;
+}
+.admin-workspace .admin-section-intro {
+  margin-bottom: 24px;
+}
+.admin-workspace .admin-primary-button {
+  min-height: 42px;
+  padding-inline: 17px;
+  font-size: 12px;
+  font-weight: 650;
+  box-shadow: 0 3px 8px #1769aa12;
+}
+.admin-workspace .admin-stat-grid {
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.admin-workspace .admin-stat {
+  min-height: 140px;
+  padding: 20px;
+  border-color: var(--border);
+  background: #fff;
+  box-shadow: var(--card-shadow);
+}
+.admin-workspace .admin-stat::before {
+  height: 2px;
+  opacity: 0.6;
+}
+.admin-workspace .admin-stat-heading {
+  font-size: 12px;
+  font-weight: 600;
+}
+.admin-workspace .admin-stat-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 0;
+  box-shadow: none;
+  background: color-mix(in srgb, var(--stat-accent) 12%, white);
+  color: var(--stat-ink);
+}
+.admin-workspace .admin-stat > strong {
+  margin-top: 6px;
+  font-size: 32px;
+  letter-spacing: -0.05em;
+  line-height: 1.2;
+}
+.admin-workspace .admin-stat small {
+  margin-top: 6px;
+  font-size: 11px;
+}
+.admin-workspace .admin-overview-grid {
+  gap: 22px;
+  grid-template-columns: minmax(0, 1.8fr) minmax(280px, 1fr);
+}
+.admin-workspace .admin-request-section,
+.admin-workspace .admin-quick-actions {
+  background: white;
+  border-color: var(--border);
+}
+.admin-workspace .admin-request-section .admin-section-heading,
+.admin-workspace .admin-quick-heading {
+  background: #fff;
+  border-bottom: 1px solid var(--border-soft);
+  padding: 20px 22px;
+  min-height: 76px;
+}
+.admin-workspace .admin-request-section .admin-section-heading h2,
+.admin-workspace .admin-quick-heading h2 {
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+.admin-workspace .admin-request-section .admin-section-heading p,
+.admin-workspace .admin-quick-heading p {
+  font-size: 12px;
+}
+.admin-workspace .admin-request-section .admin-text-link {
+  border: 0;
+  background: #f2f6fb;
+  box-shadow: none;
+  font-size: 11px;
+  padding: 8px 10px;
+}
+.admin-workspace .admin-request-table th {
+  background: var(--surface-soft);
+  font-size: 11px;
+  font-weight: 650;
+  color: var(--text-secondary);
+  padding: 13px 16px;
+}
+.admin-workspace .admin-request-section .admin-request-table {
+  width: 100%;
+  min-width: 620px;
+  table-layout: auto;
+}
+.admin-workspace .admin-request-section .admin-request-table th,
+.admin-workspace .admin-request-section .admin-request-table td {
+  overflow-wrap: anywhere;
+}
+.admin-workspace .admin-request-table td {
+  background: #fff;
+  padding: 14px 16px;
+  font-size: 12px;
+}
+.admin-workspace .admin-request-section .admin-empty {
+  background: #fff;
+  padding: 36px 20px;
+}
+.admin-workspace .admin-quick-body {
+  background: var(--surface-soft);
+  padding: 14px;
+  gap: 10px;
+}
+.admin-workspace .admin-action-tile {
+  background: #fff;
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 13px;
+  box-shadow: none;
+}
+.admin-workspace .admin-action-tile:hover {
+  background: #f7faff;
+  border-color: #c5d9eb;
+}
+.admin-workspace .admin-action-tile strong {
+  font-size: 12px;
+}
+.admin-workspace .admin-action-tile small {
+  font-size: 11px;
+  line-height: 1.5;
+}
+.admin-workspace .admin-action-icon {
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 9px;
+  box-shadow: none;
+  background: #edf4fc;
+}
+.admin-workspace .admin-workspace-footer {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-color: var(--border);
+  font-size: 10px;
+}
+.admin-workspace button.admin-text-link {
+  border: 0;
+  border-radius: 7px;
+  background: #f0f5fb;
+  padding: 7px 10px;
+}
+.admin-workspace button:disabled {
+  cursor: not-allowed;
+}
+@media (max-width: 1200px) {
+  .admin-workspace .admin-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 1000px) {
+  .admin-workspace .admin-topbar {
+    padding: 12px 20px;
+  }
+  .admin-workspace .admin-content {
+    padding: 24px 20px;
+  }
+}
+@media (max-width: 640px) {
+  .admin-workspace .admin-request-section .admin-request-table {
+    min-width: 580px;
+  }
+  .admin-workspace .admin-topbar {
+    padding: 10px 14px;
+    height: 64px;
+    gap: 10px;
+  }
+  .admin-workspace .admin-topbar h1 {
+    font-size: 17px;
+  }
+  .admin-workspace .admin-topbar p {
+    display: none;
+  }
+  .admin-workspace .admin-content {
+    padding: 22px 14px;
+  }
+  .admin-workspace .admin-stat-grid {
+    gap: 12px;
+  }
+  .admin-workspace .admin-stat {
+    min-height: 132px;
+    padding: 15px;
+  }
+  .admin-workspace .admin-stat-heading {
+    font-size: 11px;
+  }
+  .admin-workspace .admin-stat-icon {
+    width: 30px;
+    height: 30px;
+  }
+  .admin-workspace .admin-welcome {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .admin-workspace .admin-welcome > .admin-primary-button {
+    justify-self: start;
+  }
+}
+
+/* Shared dashboard surfaces and request identifiers. */
+.admin-workspace {
+  --blue-600: #146f99;
+  --primary-hover: #105c80;
+  --card-shadow: 0 6px 22px rgba(23, 50, 74, 0.055);
+}
+.admin-workspace .admin-topbar {
+  background: #fff;
+}
+.admin-workspace .admin-surface {
+  border-color: var(--border);
+  box-shadow: var(--card-shadow);
+}
+.admin-workspace .admin-section-heading h2,
+.admin-workspace .admin-quick-heading h2 {
+  padding-left: 12px;
+  border-left: 3px solid #2588b0;
+}
+.admin-workspace .admin-stat::before {
+  height: 3px;
+  opacity: 0.7;
+}
+.admin-workspace .admin-stat::after {
+  content: none;
+  position: absolute;
+  right: -18px;
+  bottom: -28px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--stat-accent) 4%, transparent);
+  pointer-events: none;
+}
+.admin-workspace .admin-request-table th {
+  background: #edf3f8;
+  color: #475e73;
+  border-top: 0;
+  border-bottom: 1px solid #cddbe6;
+  font-size: 11px;
+  letter-spacing: 0.025em;
+}
+.admin-workspace .admin-request-table td {
+  border-bottom-color: var(--border-soft);
+}
+.admin-workspace .admin-request-table tbody tr:hover > td {
+  background: #f6faff;
+}
+.admin-workspace .admin-tracking-id {
+  display: inline-block;
+  max-width: 100%;
+  padding: 6px 9px;
+  border: 1px solid #cde1ee;
+  border-radius: 6px;
+  background: #edf6fc;
+  color: #175f85;
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+}
+
+/* Dashboard readability, density and responsive tables. */
+.admin-workspace .admin-welcome {
+  align-items: center;
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--border-soft);
+}
+.admin-workspace .admin-welcome h2 {
+  font-size: clamp(22px, 2vw, 28px);
+}
+.admin-workspace .admin-welcome p:not(.admin-eyebrow) {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.admin-workspace .admin-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+.admin-workspace .admin-stat {
+  min-height: 116px;
+  padding: 16px 18px;
+}
+.admin-workspace .admin-stat-heading {
+  font-size: 13px;
+}
+.admin-workspace .admin-stat > strong {
+  font-variant-numeric: tabular-nums;
+}
+.admin-workspace .admin-stat small {
+  font-size: 12px;
+}
+.admin-workspace .admin-request-section {
+  overflow: hidden;
+}
+.admin-workspace .admin-request-section .admin-section-heading h2,
+.admin-workspace .admin-quick-heading h2 {
+  font-size: 18px;
+}
+.admin-workspace .admin-request-section .admin-section-heading p {
+  font-size: 13px;
+}
+.admin-workspace .admin-request-section .admin-text-link {
+  font-size: 12px;
+}
+.admin-workspace .admin-request-table th {
+  font-size: 12px;
+  padding: 14px 16px;
+}
+.admin-workspace .admin-request-table td {
+  font-size: 13px;
+  padding: 16px;
+  vertical-align: middle;
+}
+.admin-workspace .admin-request-table td[colspan] {
+  padding: 0;
+}
+.admin-workspace .admin-request-table td .admin-text-link {
+  white-space: normal;
+}
+.admin-workspace .admin-request-section .admin-empty {
+  width: auto;
+  min-height: 128px;
+  padding: 22px 20px;
+  box-sizing: border-box;
+}
+.admin-workspace .admin-empty h3 {
+  font-size: 15px;
+}
+.admin-workspace .admin-empty p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.admin-workspace .admin-empty .admin-primary-button {
+  margin-top: 18px;
+}
+.admin-workspace .admin-table-scroll:focus-visible {
+  outline-offset: -3px;
+}
+.admin-workspace .admin-action-tile strong {
+  font-size: 13px;
+}
+.admin-workspace .admin-action-tile small {
+  font-size: 12px;
+}
+@media (max-width: 640px) {
+  .admin-workspace .admin-welcome {
+    gap: 16px;
+  }
+  .admin-workspace .admin-welcome > .admin-primary-button {
+    width: 100%;
+    justify-content: center;
+  }
+  .admin-workspace .admin-request-section .admin-section-heading {
+    gap: 12px;
+    padding: 18px 16px;
+  }
+}
+
+.admin-workspace .admin-request-section .admin-request-table.is-empty {
+  min-width: 0;
+  table-layout: fixed;
+}
+.admin-workspace .admin-request-table.is-empty th {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 480px) {
+  .admin-workspace .admin-request-table.is-empty th {
+    padding: 12px 6px;
+    font-size: 11px;
+  }
+}
+
+/* Keep real account names and feedback readable at narrow widths. */
+.admin-workspace .admin-session .admin-sidebar-label {
+  min-width: 0;
+}
+.admin-workspace .admin-session .admin-sidebar-label > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 1.5;
+  color: #c2d3e3;
+}
+.admin-workspace .admin-profile-copy strong {
+  font-size: 13px;
+  line-height: 1.4;
+}
+.admin-workspace .admin-profile-chip .admin-account-name {
+  display: block;
+  max-width: 220px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.admin-workspace .admin-topbar-heading,
+.admin-workspace .admin-topbar-heading > div,
+.admin-workspace .admin-welcome > div {
+  min-width: 0;
+}
+.admin-workspace .admin-welcome h2 {
+  overflow-wrap: anywhere;
+}
+.admin-workspace .admin-topbar-heading h1 {
+  overflow-wrap: anywhere;
+}
+.admin-workspace .admin-topbar-account {
+  flex-shrink: 0;
+}
+.admin-workspace .admin-profile-copy {
+  min-width: 0;
+}
+.admin-workspace .admin-account-name {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.admin-workspace .admin-stat-skeleton {
+  display: block;
+  width: 64px;
+  height: 34px;
+  margin-top: 10px;
+  border-radius: 6px;
+  background: #e4ebf2;
+  animation: dashboard-loading 1.2s ease-in-out infinite alternate;
+}
+@keyframes dashboard-loading {
+  to {
+    opacity: 0.4;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .admin-workspace .admin-stat-skeleton {
+    animation: none;
+  }
+}
+@media (max-width: 640px) {
+  .admin-workspace .admin-topbar {
+    height: auto;
+    min-height: 64px;
+  }
+  .admin-workspace .admin-topbar-heading {
+    gap: 10px;
+  }
+  .admin-workspace .admin-topbar-heading h1 {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+  .admin-workspace .admin-profile-chip {
+    display: none;
+  }
+}
+
+/* Predictable sizing and consistent panel headings on both dashboards. */
+.admin-workspace .admin-section-heading,
+.admin-workspace .admin-quick-heading {
+  min-height: 68px;
+}
+.admin-workspace .admin-section-heading h2 {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+.admin-workspace .admin-section-heading p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.admin-workspace .admin-section-heading .admin-text-link {
+  min-height: 36px;
+}
+.admin-workspace .admin-stat,
+.admin-workspace .admin-topbar,
+.admin-workspace .admin-primary-button,
+.admin-workspace .admin-action-tile {
+  box-sizing: border-box;
+}
+.admin-workspace .admin-stat-heading {
+  min-height: 36px;
+}
+.admin-workspace .admin-tracking-id {
+  font-size: 12px;
+}
+.admin-workspace .admin-primary-button {
+  min-height: 42px;
+}
+@media (max-width: 640px) {
+  .admin-workspace .admin-stat {
+    min-height: 112px;
+    padding: 14px;
+  }
+  .admin-workspace .admin-section-heading {
+    flex-wrap: wrap;
+  }
+  .admin-workspace .admin-section-heading .admin-text-link {
+    white-space: normal;
+  }
+}
+
+/* Actionable feedback and comfortable touch targets. */
+.admin-workspace .dashboard-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border: 1px solid #e7c6c6;
+  border-left: 3px solid #b44c53;
+  border-radius: 10px;
+  background: #fff7f7;
+  color: #80353d;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.admin-workspace .dashboard-error button {
+  min-height: 40px;
+}
+@media (pointer: coarse) {
+  .admin-workspace .admin-text-link {
+    min-height: 44px;
+  }
+  .admin-workspace .admin-request-table th {
+    padding-block: 12px;
+  }
+}
+@media (max-width: 640px) {
+  .admin-workspace .admin-primary-button {
+    min-height: 44px;
+  }
+  .admin-workspace .account-alert.is-clear {
+    gap: 8px;
+  }
+  .admin-workspace .account-alert.is-clear > div {
+    min-width: 0;
+  }
+}

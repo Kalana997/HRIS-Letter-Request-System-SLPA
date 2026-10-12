@@ -1,0 +1,405 @@
+/* Application-wide UI standards. Component layout rules remain local. */
+:root {
+  --ui-canvas: #f1f5f9;
+  --ui-surface: #ffffff;
+  --ui-ink: #172f47;
+  --ui-muted: #536577;
+  --ui-primary: #146f99;
+  --ui-line: #d6e0e8;
+  --ui-radius: 12px;
+}
+#app .admin-workspace {
+  --page-background: var(--ui-canvas);
+  --text-primary: var(--ui-ink);
+  --text-secondary: var(--ui-muted);
+  --border: var(--ui-line);
+  font-size: 15px;
+  line-height: 1.5;
+}
+#app .admin-workspace .admin-topbar h1 { font-size: 24px; letter-spacing: -.025em; }
+#app .admin-workspace .admin-nav-link { font-size: 14px; min-height: 48px; }
+#app .admin-workspace .admin-profile-copy strong { font-size: 13px; }
+#app .admin-workspace .admin-account-name { font-size: 12px; }
+#app .admin-workspace .admin-primary-button { font-size: 14px; min-height: 44px; }
+#app .admin-workspace .admin-text-link { font-size: 14px; }
+#app .admin-workspace .admin-stat-heading { font-size: 14px; }
+#app .admin-workspace .admin-stat > strong { font-size: 32px; }
+#app .admin-workspace .admin-section-intro p:not(.admin-eyebrow) { font-size: 15px; line-height: 1.6; }
+#app .admin-workspace :is(.employee-form header, .detail-card header) {
+  background: #fff;
+  border-bottom: 1px solid var(--border-soft);
+  padding: 20px 24px;
+}
+#app .admin-workspace :is(.employee-form header h2, .detail-card header h2) { font-size: 20px; line-height: 1.35; }
+#app .admin-workspace :is(.employee-form header p, .muted, .detail-note, .document-note) { font-size: 14px; line-height: 1.6; }
+#app .admin-workspace :is(.field-grid label > span, .request-filter label, .detail-dialog label) { font-size: 14px; font-weight: 600; }
+#app .admin-workspace :is(input:not([type=checkbox]):not([type=radio]), select, textarea) {
+  font: inherit;
+  font-size: 15px;
+  color: var(--text-primary);
+  background-color: #fff;
+  border: 1px solid #aabcca;
+  border-radius: 9px;
+  min-height: 46px;
+  padding: 10px 12px;
+  max-width: 100%;
+}
+#app .admin-workspace textarea { min-height: 120px; resize: vertical; }
+#app .admin-workspace :is(input, select, textarea):focus-visible {
+  outline: 3px solid #146f9933;
+  outline-offset: 2px;
+  border-color: #146f99;
+}
+#app .admin-workspace :is(input, select, textarea)[aria-invalid=true] { border-color: #af3547; }
+#app .admin-workspace :is(input[type=checkbox], input[type=radio]) { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--ui-primary); }
+#app .admin-workspace .type-choice { min-height: 76px; background: #fff; transition: border-color 160ms ease, background 160ms ease; }
+#app .admin-workspace .type-choice:hover { border-color: #6f9bb5; background: #f8fbfe; }
+#app .admin-workspace .type-choice:has(input:checked) { border-color: var(--ui-primary); background: #edf6fc; box-shadow: inset 3px 0 var(--ui-primary); }
+#app .admin-workspace .type-choice:focus-within { outline: 3px solid #146f9933; outline-offset: 2px; }
+#app .admin-workspace :is(.detail-button, .document-actions button, .request-pagination button, .account-pagination button, .reject-button, .request-clear) {
+  min-height: 44px;
+  font-size: 14px;
+  line-height: 1.4;
+  border-radius: 9px;
+  padding: 10px 14px;
+}
+#app .admin-workspace :is(.request-pagination, .account-pagination, .detail-breadcrumb, .account-review-note) { font-size: 14px; line-height: 1.6; }
+#app .admin-workspace :is(.account-state, .identity-caption, .account-rows small) { font-size: 12px; }
+#app .admin-workspace :is(.account-detail dl, .detail-fields dd) { font-size: 15px; }
+#app .admin-workspace .detail-fields dt { color: var(--text-secondary); font-size: 14px; }
+#app .admin-workspace .detail-intro h2 { font-size: clamp(24px, 2.5vw, 32px); overflow-wrap: anywhere; }
+#app .admin-workspace .detail-dialog {
+  background: #fff;
+  padding: 28px;
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 80px #08274733;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - 32px);
+  overscroll-behavior: contain;
+}
+#app .admin-workspace .detail-dialog::backdrop { background: #08274780; backdrop-filter: blur(3px); }
+#app .admin-workspace :is(.validation-error, .document-error, .notification-error) { font-size: 14px; line-height: 1.6; color: #a02e43; }
+#app .admin-workspace :is(.account-error, .account-feedback) { border: 1px solid currentColor; line-height: 1.6; font-size: 14px; }
+#app .admin-workspace #app .admin-workspace-footer { font-size: 12px; flex-wrap: wrap; gap: 10px; }
+#app .admin-workspace :is(.admin-request-table, .queue-table) { font-variant-numeric: tabular-nums; }
+#app .admin-workspace .admin-request-table th { font-size: 13px; }
+#app .admin-workspace .admin-request-table td { font-size: 14px; }
+#app .admin-workspace .admin-empty p { font-size: 14px; }
+#app .admin-workspace .admin-empty h3 { font-size: 16px; }
+/* Auth screens keep their navy brand treatment, with readable controls. */
+#app .login-page.auth-layout :is(.portal-switch, .card-footer, .access-back, .registration-invitation) { font-size: 14px; line-height: 1.6; }
+#app .login-page.auth-layout :is(input:not([type=checkbox]):not([type=radio]), select) { min-height: 46px; font-size: 15px; }
+#app .login-page.auth-layout .login-button { min-height: 48px; font-size: 15px; }
+#app .login-page.auth-layout :is(.password-toggle, .remember-me) { min-height: 44px; }
+#app .login-page.auth-layout .error-message { font-size: 14px; line-height: 1.6; }
+#app .login-page.auth-layout :is(.login-card, .registration-card) { border-radius: 18px; }
+@media (max-height: 800px) and (min-width: 961px) {
+  #app .login-page.auth-layout { height: auto; min-height: 100dvh; overflow: visible; padding-block: 32px; }
+}
+@media (max-width: 700px) {
+  #app .admin-workspace .request-filter-grid { grid-template-columns: minmax(0, 1fr); }
+  #app .admin-workspace .search-filter { grid-column: auto; }
+  #app .admin-workspace .request-filter-footer { flex-wrap: wrap; }
+  #app .admin-workspace .detail-dialog { padding: 20px; }
+  #app .admin-workspace .dialog-actions { display: flex; gap: 10px; }
+  #app .admin-workspace .dialog-actions button { flex: 1 1 120px; }
+}
+@media (max-width: 640px) {
+  #app .admin-workspace .admin-topbar h1 { font-size: 20px; }
+  #app .admin-workspace :is(input:not([type=checkbox]):not([type=radio]), select, textarea),
+  #app .login-page.auth-layout :is(input:not([type=checkbox]):not([type=radio]), select) { font-size: 16px; }
+  #app .admin-workspace :is(.employee-form header, .detail-card header, .form-body) { padding: 18px; }
+  #app .admin-workspace .document-actions button { flex: 1 1 120px; }
+  #app .admin-workspace .account-actions { flex-wrap: wrap; position: static; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app .admin-workspace .type-choice { transition: none; }
+}
+
+/* Final dashboard hierarchy and short-screen navigation. */
+#app .admin-workspace .admin-welcome {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  gap: 16px;
+}
+#app .admin-workspace .admin-welcome h2 { margin: 0; font-size: clamp(24px, 2.1vw, 28px); line-height: 1.3; }
+#app .admin-workspace .admin-welcome .admin-eyebrow { margin-bottom: 6px; }
+#app .admin-workspace .admin-welcome p:not(.admin-eyebrow) { margin: 6px 0 0; font-size: 14px; }
+#app .admin-workspace .account-alert.is-clear { padding: 8px 18px; margin-bottom: 18px; min-height: 52px; }
+#app .admin-workspace .account-alert.is-clear h2 { font-size: 14px; }
+#app .admin-workspace .admin-stat { min-height: 108px; padding: 14px 18px; }
+#app .admin-workspace .admin-stat-heading { height: auto; min-height: 36px; align-items: center; }
+#app .admin-workspace .admin-stat > strong { margin: 8px 0 0; line-height: 1.1; }
+#app .admin-workspace .admin-stat small { display: none; }
+#app .admin-workspace .admin-stat-grid { margin-bottom: 18px; gap: 16px; }
+#app .admin-workspace .admin-sidebar {
+  overflow: hidden;
+  padding-bottom: max(20px, env(safe-area-inset-bottom));
+  gap: 16px;
+}
+#app .admin-workspace .admin-sidebar nav {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  align-content: start;
+  scrollbar-width: thin;
+  scrollbar-color: #55748b transparent;
+}
+#app .admin-workspace .admin-sidebar-bottom { flex-shrink: 0; margin-top: 0; }
+#app .admin-workspace .admin-brand { flex-shrink: 0; padding-bottom: 12px; }
+#app .admin-workspace .admin-nav-caption { margin-bottom: 0; flex-shrink: 0; }
+#app .admin-workspace .admin-signout { min-height: 46px; }
+#app .admin-workspace .dashboard-notifications-heading p { max-width: none; line-height: 1.5; }
+#app .admin-workspace :is(.admin-request-section .admin-section-heading, .dashboard-notifications-heading) {
+  min-height: 80px;
+  padding: 16px 18px;
+  box-sizing: border-box;
+}
+#app .admin-workspace :is(.admin-request-section .admin-section-heading, .dashboard-notifications-heading) h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.35;
+}
+#app .admin-workspace :is(.admin-request-section .admin-section-heading, .dashboard-notifications-heading) p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+@media (max-height: 700px) {
+  #app .admin-workspace .admin-session { padding: 10px; margin-bottom: 8px; }
+  #app .admin-workspace .admin-sidebar { gap: 10px; padding-top: 18px; }
+}
+@media (max-width: 640px) {
+  #app .admin-workspace .admin-stat { min-height: 108px; padding: 14px; }
+  #app .admin-workspace .account-alert.is-clear { gap: 4px; }
+  #app .admin-workspace .dashboard-notifications-heading { flex-wrap: wrap; }
+}
+
+/* Full notification pages; dashboard previews retain their compact design. */
+#app .admin-workspace .admin-sidebar nav { overflow-x: hidden; }
+#app .admin-workspace .admin-nav-link { min-width: 0; }
+#app .admin-workspace .notifications-list:not(.is-compact) { padding: 24px; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-controls {
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-soft);
+}
+#app .admin-workspace .notification-filters { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: 12px; background: #f3f6fa; }
+#app .admin-workspace .notification-filters button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 8px 16px; border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--text-secondary); font: inherit; font-size: 14px; font-weight: 600; }
+#app .admin-workspace .notification-filters button[aria-pressed=true] { background: #fff; border-color: var(--border); color: var(--blue-600); box-shadow: 0 2px 5px #17324a0a; }
+#app .admin-workspace .notification-count { padding: 1px 7px; border-radius: 20px; background: #e3eef7; color: #175f85; font-size: 12px; font-variant-numeric: tabular-nums; }
+#app .admin-workspace .notification-context { margin: 8px 0 0; font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-button { min-height: 44px; font-size: 14px; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-open { padding: 20px; gap: 10px; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-heading strong { font-size: 16px; line-height: 1.5; flex: 1; min-width: 120px; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-message { font-size: 14px; max-width: 85ch; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-action { font-size: 14px; font-weight: 600; }
+#app .admin-workspace .notifications-list:not(.is-compact) .read-state { flex-shrink: 0; font-size: 12px; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-item { transition: border-color 160ms ease, box-shadow 160ms ease; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-item:hover { border-color: #8eafc6; box-shadow: 0 4px 14px #17324a08; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-item.is-unread { border-color: #9bc4df; background: #f2f8fd; box-shadow: inset 3px 0 #146f99; }
+#app .admin-workspace .notifications-list:not(.is-compact) .admin-empty { min-height: 210px; padding: 32px 20px; }
+#app .admin-workspace .notifications-list:not(.is-compact) .admin-empty button { margin-top: 16px; }
+#app .admin-workspace .notification-pagination { margin-top: 20px; padding-top: 16px; font-size: 13px; }
+#app .admin-workspace .notification-pagination nav { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 640px) {
+  #app .admin-workspace .notifications-list:not(.is-compact) { padding: 16px; }
+  #app .admin-workspace .notifications-list:not(.is-compact) .notification-open { padding: 16px; }
+  #app .admin-workspace .notification-toolbar-main { width: 100%; }
+  #app .admin-workspace .notification-filters { display: flex; }
+  #app .admin-workspace .notification-filters button { flex: 1; padding-inline: 10px; }
+  #app .admin-workspace .notifications-list:not(.is-compact) .notification-meta { gap: 8px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app .admin-workspace .notifications-list:not(.is-compact) .notification-item { transition: none; }
+}
+
+/* Refine the full activity page without changing compact dashboard cards. */
+#app .admin-workspace .notification-caught-up {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #c9e4d7;
+  border-radius: 9px;
+  color: #256447;
+  background: #f0f8f3;
+  font-size: 14px;
+  font-weight: 600;
+}
+#app .admin-workspace .notification-caught-up svg { width: 18px; height: 18px; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-open {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  padding: 18px 20px;
+}
+#app .admin-workspace .notifications-list:not(.is-compact) :is(.notification-heading, .notification-message) { grid-column: 1 / -1; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-meta { align-self: center; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-action { align-self: start; justify-self: start; text-align: left; }
+#app .admin-workspace .notifications-list:not(.is-compact) .notification-pagination { margin-top: 16px; padding-top: 0; border-top: 0; }
+@media (max-width: 700px) {
+  #app .admin-workspace .notifications-list:not(.is-compact) .notification-open { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+  #app .admin-workspace .notifications-list:not(.is-compact) .notification-action { text-align: left; }
+}
+
+/* Employee application review. */
+#app .admin-workspace .account-toolbar { gap: 10px; padding-bottom: 18px; border-bottom: 1px solid var(--border-soft); }
+#app .admin-workspace .account-toolbar label { width: 100%; font-size: 14px; font-weight: 600; }
+#app .admin-workspace .account-toolbar select { flex: 1; min-width: 150px; }
+#app .admin-workspace .account-toolbar button { min-height: 44px; }
+#app .admin-workspace .account-empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 200px; padding: 24px 12px; text-align: center; }
+#app .admin-workspace .account-empty-state h3 { margin: 0 0 8px; font-size: 17px; line-height: 1.4; }
+#app .admin-workspace .account-empty-state p { margin: 0; max-width: 46ch; color: var(--text-secondary); font-size: 14px; line-height: 1.6; }
+#app .admin-workspace .account-detail-placeholder { min-height: 264px; }
+#app .admin-workspace .account-rows { margin-top: 18px; }
+#app .admin-workspace .account-rows button.selected { border-color: var(--blue-600); background: #edf6fc; box-shadow: inset 3px 0 var(--blue-600); }
+#app .admin-workspace .account-pagination { justify-content: space-between; border-top: 1px solid var(--border-soft); padding-top: 16px; }
+#app .admin-workspace .account-pagination nav { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 640px) {
+  #app .admin-workspace :is(.account-list, .account-detail) { padding: 18px; }
+  #app .admin-workspace .account-detail-placeholder { min-height: 180px; }
+}
+
+#app .admin-workspace .employee-template-access { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-soft); }
+#app .admin-workspace .employee-template-access h3 { font-size: 18px; margin: 0; }
+#app .admin-workspace .employee-template-access > p { font-size: 14px; line-height: 1.6; }
+#app .admin-workspace .assignment-options { display: grid; gap: 10px; margin-top: 16px; }
+#app .admin-workspace .assignment-options label { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--border); border-radius: 9px; cursor: pointer; }
+#app .admin-workspace .assignment-options label:has(input:checked) { border-color: var(--blue-600); background: #edf6fc; }
+#app .admin-workspace .assignment-options :is(strong, small) { display: block; }
+#app .admin-workspace .assignment-options small { color: var(--text-secondary); margin-top: 4px; }
+#app .admin-workspace .template-import-result { white-space: pre-wrap; font-size: 14px; }
+#app .admin-workspace .template-catalogue-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 24px; }
+#app .admin-workspace .template-library-card { padding: 20px; border: 1px solid var(--border); border-radius: 12px; }
+#app .admin-workspace .template-library-card h3 { font-size: 17px; margin: 12px 0; }
+#app .admin-workspace .template-library-card p { font-size: 14px; color: var(--text-secondary); }
+#app .admin-workspace :is(.template-language, .template-availability) { display: inline-block; padding: 4px 8px; border-radius: 6px; background: #edf6fc; color: #175f85; font-size: 12px; }
+#app .admin-workspace .template-upload { margin-top: 24px; }
+#app .admin-workspace .template-upload-form { padding: 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+#app .admin-workspace .template-upload-form label { display: grid; gap: 8px; font-size: 14px; }
+#app .admin-workspace .template-upload-form button { justify-self: start; }
+@media (max-width: 1000px) { #app .admin-workspace .template-catalogue-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { #app .admin-workspace :is(.template-catalogue-grid, .template-upload-form) { grid-template-columns: minmax(0, 1fr); padding: 18px; } }
+
+#app .admin-workspace .template-configure { display: flex; margin-top: 16px; min-height: 40px; }
+#app .admin-workspace .mapping-form { padding: 24px; display: grid; gap: 18px; }
+#app .admin-workspace .mapping-row { display: grid; grid-template-columns: minmax(110px, .6fr) repeat(2, minmax(0, 1fr)); align-items: center; gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border-soft); }
+#app .admin-workspace .mapping-row label { display: grid; gap: 6px; font-size: 14px; }
+#app .admin-workspace .mapping-row strong { overflow-wrap: anywhere; }
+#app .admin-workspace .mapping-form > button { justify-self: start; }
+@media (max-width: 700px) { #app .admin-workspace .mapping-row { grid-template-columns: minmax(0, 1fr); } }
+
+#app .admin-workspace .automatic-profile-summary { padding: 18px; margin: 20px 0; border: 1px solid #c9e4d7; border-radius: 10px; background: #f5faf7; }
+#app .admin-workspace .automatic-profile-summary h3 { font-size: 16px; margin: 0 0 14px; }
+#app .admin-workspace .automatic-profile-summary dt { text-transform: capitalize; }
+
+/* Recipient/request labels must remain readable on the light employee form. */
+#app .admin-workspace .employee-form .field-grid label > span,
+#app .admin-workspace .employee-form .letter-recipient-panel label { color: var(--text-primary); }
+
+/* Shared workspace palette: neutral canvas, navy structure, restrained blue actions. */
+#app .admin-workspace {
+  --ui-canvas: #e9edf1;
+  --ui-ink: #192e42;
+  --ui-muted: #526174;
+  --surface: #fff;
+  --surface-soft: #f2f4f6;
+  --border: #c3ccd5;
+  --border-soft: #dde3e9;
+  --blue-600: #245c89;
+  --primary-hover: #19476d;
+  --card-shadow: 0 3px 14px #192e420d;
+  background: var(--ui-canvas);
+  color: var(--ui-ink);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+#app .admin-workspace :is(.admin-main-frame, .admin-content) { background: var(--ui-canvas); }
+#app .admin-workspace .admin-topbar { background: #fff; border-bottom: 1px solid var(--border); }
+#app .admin-workspace :is(.admin-surface, .account-list, .account-detail) {
+  background: #fff;
+  border: 1px solid var(--border);
+  box-shadow: var(--card-shadow);
+}
+#app .admin-workspace :is(.admin-section-heading, .dashboard-notifications-heading, .employee-form header, .detail-card header, .request-controls, .request-pagination, .account-toolbar, .account-pagination) {
+  background: #f2f4f6;
+  color: #263d51;
+  border-color: #d1d9e1;
+}
+#app .admin-workspace .admin-stat {
+  background: #f4f6f8;
+  border-color: #c3ccd5;
+  box-shadow: var(--card-shadow);
+}
+#app .admin-workspace :is(.template-library-card, .final-document, .request-summary-section, .letter-recipient-panel, .assignment-options label, .type-choice) {
+  background: #edf1f5;
+  border: 1px solid #bdc9d5;
+}
+#app .admin-workspace :is(.type-choice, .assignment-options label):hover { background: #e5ecf3; border-color: #829bb1; }
+#app .admin-workspace :is(.type-choice, .assignment-options label):has(input:checked) { background: #e1edf7; border-color: #245c89; }
+#app .admin-workspace :is(.admin-request-table, .queue-table) th {
+  background: #dce3ea;
+  color: #273d51;
+  border-bottom: 1px solid #b7c4d0;
+  font-weight: 600;
+}
+#app .admin-workspace :is(.admin-request-table, .queue-table) td { background: #fff; border-bottom-color: #d6dee6; color: #20364b; }
+#app .admin-workspace :is(.admin-request-table, .queue-table) tbody tr:nth-child(even) > td { background: #f3f6f8; }
+#app .admin-workspace :is(.admin-request-table, .queue-table) tbody tr:hover > td { background: #eaf1f7; }
+#app .admin-workspace .employee-documents .final-document { background: transparent; border: 0; border-bottom: 1px solid #d1dbe4; }
+#app .admin-workspace .employee-documents .final-document:last-of-type { border-bottom: 0; }
+#app .admin-workspace :is(.admin-primary-button, .document-actions .download-button) {
+  background: #245c89;
+  border: 1px solid #245c89;
+  color: #fff;
+  box-shadow: 0 2px 4px #17324a14;
+}
+#app .admin-workspace :is(.admin-primary-button, .document-actions .download-button):hover:not(:disabled) { background: #19476d; border-color: #19476d; }
+#app .admin-workspace :is(.detail-button, .request-clear, .request-pagination button, .account-pagination button, .notification-button, .template-configure, .document-actions .view-button) {
+  background: #f7fafc;
+  border: 1px solid #90a8bd;
+  color: #245477;
+  box-shadow: none;
+}
+#app .admin-workspace :is(.detail-button, .request-clear, .request-pagination button, .account-pagination button, .notification-button, .template-configure, .document-actions .view-button):hover:not(:disabled) { background: #e1ebf3; border-color: #537b9d; }
+#app .admin-workspace :is(.danger-button, .reject-button) { background: #a93344; border: 1px solid #a93344; color: #fff; }
+#app .admin-workspace :is(.danger-button, .reject-button):hover:not(:disabled) { background: #8c2837; border-color: #8c2837; }
+#app .admin-workspace :is(.request-pagination button, .account-pagination button):disabled {
+  background: #e5e9ee;
+  border-color: #c1cbd5;
+  color: #647386;
+  opacity: 1;
+  cursor: default;
+}
+#app .admin-workspace .admin-tracking-id { background: #edf2f6; border-color: #c6d3de; color: #315570; }
+#app .admin-workspace :is(.template-language, .template-availability) { background: #e5edf4; color: #315570; }
+#app .admin-workspace .automatic-profile-summary { background: #edf2f6; border-color: #c6d3de; }
+#app .admin-workspace .admin-eyebrow { color: #526b80; }
+#app .admin-workspace .admin-sidebar { background: #112d42; }
+#app .admin-workspace .admin-nav-link.router-link-active { background: #21465f; border-color: #3a607a; box-shadow: inset 3px 0 #8baec8; }
+#app .admin-workspace :is(.admin-primary-button, .detail-button, .document-actions button, .request-pagination button, .account-pagination button) { border-radius: 8px; font-weight: 600; }
+
+/* Compact account review keeps information and actions in normal reading order. */
+#app .admin-workspace .account-workspace { grid-template-columns: minmax(250px, .65fr) minmax(0, 1.65fr); gap: 20px; }
+#app .admin-workspace .account-identity { padding-bottom: 14px; margin-bottom: 14px; gap: 12px; }
+#app .admin-workspace .account-photo { width: 52px; height: 60px; border-radius: 9px; }
+#app .admin-workspace .account-edit-button { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 8px 12px; margin-bottom: 10px; }
+#app .admin-workspace .account-facts { grid-template-columns: minmax(110px, .8fr) minmax(0, 1.2fr) minmax(110px, .8fr) minmax(0, 1.2fr); gap: 0 12px; margin: 0; font-size: 13px; }
+#app .admin-workspace .account-facts :is(dt, dd) { padding: 8px 0; line-height: 1.5; border-bottom-color: #e2e8ef; }
+#app .admin-workspace .account-detail .employee-template-access { margin-top: 16px; padding-top: 14px; }
+#app .admin-workspace .account-detail .assignment-options { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+#app .admin-workspace .account-detail .assignment-options label { padding: 10px; }
+#app .admin-workspace .application-edit-form fieldset { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 14px; }
+@media (max-width: 1150px) {
+  #app .admin-workspace .account-facts { grid-template-columns: minmax(110px, .8fr) minmax(0, 1.2fr); }
+}
+@media (max-width: 850px) {
+  #app .admin-workspace .account-workspace { grid-template-columns: minmax(0, 1fr); }
+  #app .admin-workspace .account-list { position: static; }
+}
+@media (max-width: 640px) {
+  #app .admin-workspace .application-edit-form fieldset,
+  #app .admin-workspace .account-detail .assignment-options { grid-template-columns: minmax(0, 1fr); }
+}
