@@ -14,7 +14,7 @@ export class ApiError extends Error {
 }
 export async function apiRequest(
   path,
-  { method = 'GET', body, token, expectedStatus, responseType = 'json' } = {},
+  { method = 'GET', body, token, expectedStatus, responseType = 'json', timeoutMs = 30000 } = {},
 ) {
   let response
   const multipart = body instanceof FormData
@@ -27,9 +27,12 @@ export async function apiRequest(
         ...(token ? { Authorization: `Bearer ${token}` } : {}),
       },
       ...(body ? { body: multipart ? body : JSON.stringify(body) } : {}),
-      signal: AbortSignal.timeout(30000),
+      signal: AbortSignal.timeout(timeoutMs),
     })
-  } catch {
+  } catch (error) {
+    if (error?.name === 'TimeoutError' && timeoutMs > 30000) {
+      throw new ApiError('PDF generation is taking longer than expected. Reload the request to check its status before retrying.')
+    }
     throw new ApiError(
       'Unable to connect to the service. Please check your connection and try again.',
     )

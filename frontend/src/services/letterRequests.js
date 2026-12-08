@@ -58,6 +58,7 @@ async function reviewAdminLetterRequest(id, action, body) {
     token: useAuthStore().token,
     body,
     expectedStatus: 200,
+    ...(action === 'approve' ? { timeoutMs: 300000 } : {}),
   })
   if (
     result.data?.id !== id ||
